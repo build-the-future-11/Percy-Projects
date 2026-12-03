@@ -87,3 +87,7 @@ Percy-Projects coordinates scientific project records; linked external research 
 | Workstream | Evidence-bounded current status | Immediate required action / source |
 | --- | --- | --- |
 | Multimodal calibration under shift (ScienceQA / Qwen2.5-VL) | NEEDS_REVIEW; NOT_YET_TESTED; NOT_AUTHORIZED / NOT_RUN | [Proposed project state](projects/multimodal-calibration/STATE.md). Original VertexED PR #709 is closed unmerged for repository isolation; seven original source files are retained byte-identically. Numerical thresholds already exist in the original manifest. Review the separately dated cross-shift input-budget amendment; actual runtime evidence, scorer/temperature receipts and run authorization remain missing. Structural fixture tests do not establish calibration or model robustness. |
+
+## 2 December 2026: public portfolio navigation
+
+The repository now has a [landing README](README.md) and a [dated public project guide](PUBLIC_PROJECT_INDEX.md). The guide links six public repositories at reviewed revisions, identifies useful source entry points, and preserves their negative, mixed, incomplete, or engineering-only boundaries. It records a documentation inspection, not a new experiment, independent reproduction, submission, or change to canonical project state. The October registry above remains a historical snapshot; its old next actions and PR states must not be assumed current.
