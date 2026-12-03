@@ -91,3 +91,7 @@ Percy-Projects coordinates scientific project records; linked external research 
 ## 2 December 2026: public portfolio navigation
 
 The repository now has a [landing README](README.md) and a [dated public project guide](PUBLIC_PROJECT_INDEX.md). The guide links six public repositories at reviewed revisions, identifies useful source entry points, and preserves their negative, mixed, incomplete, or engineering-only boundaries. It records a documentation inspection, not a new experiment, independent reproduction, submission, or change to canonical project state. The October registry above remains a historical snapshot; its old next actions and PR states must not be assumed current.
+
+## 3 December 2026: merged engineering updates in the public guide
+
+Refreshed the public guide's NeuroCAD links to merged revision `67a6cf389c11aa0d2277c7d900455f3957c873a9` ([#120](https://github.com/THE-BU1LD/NeuroCAD/pull/120)) and RIPII links to merged revision `c8fe5e650c1445802f06593d86b51c54072daa33` ([#47](https://github.com/THE-BU1LD/RIPII/pull/47)). Added direct review paths for NeuroCAD's locked development setup and RIPII's verifier/regressions. The previous revisions remain recorded in the guide's update history; the other four project snapshots are unchanged. This is source navigation and live merge-state reconciliation, with no new experimental execution or change to a scientific conclusion.

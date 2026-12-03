@@ -1,6 +1,6 @@
 # Public project guide
 
-**Reviewed: 2 December 2026.** This guide is a navigation layer over the public repositories. It records what their documentation and tracked files expose at the revisions below. It is not an independent experimental replication, a publication record, or a replacement for each project's state.
+**Initial review: 2 December 2026. NeuroCAD and RIPII updated: 3 December 2026.** This guide is a navigation layer over the public repositories. It records what their documentation and tracked files expose at the revisions below. It is not an independent experimental replication, a publication record, or a replacement for each project's state.
 
 ## Suggested review route
 
@@ -16,12 +16,14 @@ The public source describes a conversational planner and a strict compiler from 
 
 **Review path**
 
-- [Overview and supported prompts](https://github.com/THE-BU1LD/NeuroCAD/blob/a7b82fcfdab746bb9d7091b6996cf06a511b1877/README.md)
-- [Installation and first use](https://github.com/THE-BU1LD/NeuroCAD/blob/a7b82fcfdab746bb9d7091b6996cf06a511b1877/docs/QUICKSTART.md)
-- [Current engineering and research status](https://github.com/THE-BU1LD/NeuroCAD/blob/a7b82fcfdab746bb9d7091b6996cf06a511b1877/CURRENT_STATUS.md)
-- [Release status](https://github.com/THE-BU1LD/NeuroCAD/blob/a7b82fcfdab746bb9d7091b6996cf06a511b1877/RELEASE_STATUS.md)
+- [Overview and supported prompts](https://github.com/THE-BU1LD/NeuroCAD/blob/67a6cf389c11aa0d2277c7d900455f3957c873a9/README.md)
+- [Installation and first use](https://github.com/THE-BU1LD/NeuroCAD/blob/67a6cf389c11aa0d2277c7d900455f3957c873a9/docs/QUICKSTART.md)
+- [Current engineering and research status](https://github.com/THE-BU1LD/NeuroCAD/blob/67a6cf389c11aa0d2277c7d900455f3957c873a9/CURRENT_STATUS.md)
+- [Release status](https://github.com/THE-BU1LD/NeuroCAD/blob/67a6cf389c11aa0d2277c7d900455f3957c873a9/RELEASE_STATUS.md)
 
 **Evidence boundary:** the repository describes public alpha release `v0.5.0a6`. The original compiler study has a mixed conclusion; Physics v2 has a separate controlled result, and Physics v3 is engineering-implemented with scientific validation not started. The public alpha does not establish independent validation or certify generated parts for fabrication.
+
+**3 December engineering update:** [PR #120](https://github.com/THE-BU1LD/NeuroCAD/pull/120) is merged. The [reproducibility instructions](https://github.com/THE-BU1LD/NeuroCAD/blob/67a6cf389c11aa0d2277c7d900455f3957c873a9/REPRODUCIBILITY.md) now include the locked development setup and explain why the two optional CAD engines require separate environments. Start with the ordinary development setup; a controlled research reproduction has additional native-kernel and version requirements.
 
 No NeuroCAD tests, experiments, release checks, or logs were rerun or recreated for this guide.
 
@@ -31,12 +33,14 @@ RIPII includes object-state prediction, several neural and analytic controls, ph
 
 **Review path**
 
-- [Model family, controls, and recorded findings](https://github.com/THE-BU1LD/RIPII/blob/df97992548a67b2ac6bf833064b3336e6517b76a/README.md)
-- [Input/output contracts](https://github.com/THE-BU1LD/RIPII/blob/df97992548a67b2ac6bf833064b3336e6517b76a/docs/USAGE.md)
-- [Reproducibility guide](https://github.com/THE-BU1LD/RIPII/blob/df97992548a67b2ac6bf833064b3336e6517b76a/docs/REPRODUCIBILITY.md)
-- [Research audit and readiness](https://github.com/THE-BU1LD/RIPII/blob/df97992548a67b2ac6bf833064b3336e6517b76a/FINAL_RESEARCH_AUDIT.md)
+- [Model family, controls, and recorded findings](https://github.com/THE-BU1LD/RIPII/blob/c8fe5e650c1445802f06593d86b51c54072daa33/README.md)
+- [Input/output contracts](https://github.com/THE-BU1LD/RIPII/blob/c8fe5e650c1445802f06593d86b51c54072daa33/docs/USAGE.md)
+- [Reproducibility guide](https://github.com/THE-BU1LD/RIPII/blob/c8fe5e650c1445802f06593d86b51c54072daa33/docs/REPRODUCIBILITY.md)
+- [Research audit and readiness](https://github.com/THE-BU1LD/RIPII/blob/c8fe5e650c1445802f06593d86b51c54072daa33/FINAL_RESEARCH_AUDIT.md)
 
 **Evidence boundary:** the documented RIPII-MR matrix and subsequent controlled studies returned `no_advance`. The README reports a P2, evidence-partial state. The tests establish implementation properties; they do not establish predictive superiority, conditional-compute savings, or publication readiness. Synthetic and external-simulator results are development evidence, and the public source reports no owner-selected license.
+
+**3 December engineering update:** [PR #47](https://github.com/THE-BU1LD/RIPII/pull/47) is merged. The [artifact verifier](https://github.com/THE-BU1LD/RIPII/blob/c8fe5e650c1445802f06593d86b51c54072daa33/scripts/verify_artifact.py) and [focused regressions](https://github.com/THE-BU1LD/RIPII/blob/c8fe5e650c1445802f06593d86b51c54072daa33/tests/test_verify_artifact_cli.py) provide a compact code-review example: strict source verification requires a verified nonempty source inventory, duplicate JSON keys are rejected, and noncanonical artifact paths cannot alias files or bypass portable omissions. These checks establish the stated artifact/source integrity properties, not the scientific validity of a study.
 
 ## APEN: chronological residual-memory engineering
 
@@ -96,11 +100,16 @@ The links above pin the exact revisions returned by GitHub when this guide was p
 
 | Repository | Reviewed revision |
 | --- | --- |
-| [THE-BU1LD/NeuroCAD](https://github.com/THE-BU1LD/NeuroCAD) | `a7b82fcfdab746bb9d7091b6996cf06a511b1877` |
-| [THE-BU1LD/RIPII](https://github.com/THE-BU1LD/RIPII) | `df97992548a67b2ac6bf833064b3336e6517b76a` |
+| [THE-BU1LD/NeuroCAD](https://github.com/THE-BU1LD/NeuroCAD) | `67a6cf389c11aa0d2277c7d900455f3957c873a9` |
+| [THE-BU1LD/RIPII](https://github.com/THE-BU1LD/RIPII) | `c8fe5e650c1445802f06593d86b51c54072daa33` |
 | [build-the-future-11/FIM](https://github.com/build-the-future-11/FIM) | `007c65c09eca4b440f8e7102dd04f376648b3a3a` |
 | [build-the-future-11/APEN](https://github.com/build-the-future-11/APEN) | `b5018c3c1765fc8e42ce852fb8b1b612f4b0432c` |
 | [Finance-Meta-Research/FI-JEPA](https://github.com/Finance-Meta-Research/FI-JEPA) | `18fec4000e84b28454d6d4435d03d514db8e3efe` |
 | [build-the-future-11/Kyrlov-JEPA](https://github.com/build-the-future-11/Kyrlov-JEPA) | `81db9b443cd57d6644f687406cb70bddbcf1d8fa` |
 
 The review checked repository visibility, tracked paths, README scope, and the status sources linked above. No new outcomes were generated and no old outcome was relabeled. Later updates should add a new dated observation and preserve the project records that support earlier conclusions.
+
+## Update history
+
+- **2 December 2026:** the first guide reviewed NeuroCAD at `a7b82fcfdab746bb9d7091b6996cf06a511b1877` and RIPII at `df97992548a67b2ac6bf833064b3336e6517b76a`.
+- **3 December 2026:** refreshed only those two projects to their verified merged revisions above and added direct entry points for reproducible setup and artifact-verification code. The other four project snapshots and all scientific interpretations are retained from the initial review.
