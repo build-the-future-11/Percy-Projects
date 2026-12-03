@@ -10,7 +10,7 @@ A starting point for selected public projects across scientific machine learning
 | [RIPII](https://github.com/THE-BU1LD/RIPII) | Action-conditioned object-state models, geometric invariants, controls, artifact verification, and retained negative experiments. | An executable experimental prototype with explicit negative development results. The proposed hierarchy has not earned an advancement claim. |
 | [APEN residual-memory prototype](https://github.com/build-the-future-11/APEN) | A small Python implementation of chronological, bounded residual correction, with numerical and event-ordering tests. | A readable engineering example. This repository does not restore the full historical APEN forecasting study or establish forecasting benefit. |
 
-Read the [public project guide](PUBLIC_PROJECT_INDEX.md) for direct source links, a suggested review path, and the remaining limitations. Its snapshot is dated **2 December 2026**; the linked project states remain authoritative.
+Read the [public project guide](PUBLIC_PROJECT_INDEX.md) for direct source links, a suggested review path, and the remaining limitations. The initial snapshot is dated **2 December 2026**, with NeuroCAD and RIPII refreshed on **3 December 2026**; the linked project states remain authoritative.
 
 ## Research archives
 
